@@ -2,7 +2,7 @@ Welcome to the metasix-asterisk-asr wiki!
 
 # Install
 
-You need an Asterisk, to install on Ubuntu 16.04 I used the instructions on https://linuxhostsupport.com/blog/how-to-install-asterisk-on-ubuntu-16-04/. The steps are replicated below.
+You need an Asterisk, to install on Ubuntu 16.04 I used the instructions from [1]. The steps are replicated below.
 
 ```
 sudo apt-get update
@@ -28,3 +28,5 @@ sudo ln -s ~/metasix-asterisk-asr/ /home/metasix/asterisk-asr
 sudo apt install python-pip sox
 pip install pyst2 requests sox
 ```
+
+[1] https://linuxhostsupport.com/blog/how-to-install-asterisk-on-ubuntu-16-04/
