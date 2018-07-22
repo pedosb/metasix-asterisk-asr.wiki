@@ -31,4 +31,6 @@ pip install pyst2 requests sox
 
 Now configure your SIP client, use the User: 9001, Password: 9001, and IP of your server. One example below is the configuration of CSIPSimple on Android. To test the system call the number 2. To configure more other accounts follow the default Asterisk configurations in `/etc/asterisk/sip.conf`, and to change the channel `/etc/asterisk/extensions.conf`.
 
+![](https://github.com/pedosb/metasix-asterisk-asr/raw/master/Screenshot_20180722-120128_CSipSimple.jpg)
+
 [1] https://linuxhostsupport.com/blog/how-to-install-asterisk-on-ubuntu-16-04/
